@@ -25,7 +25,31 @@ Most of what I know I learned by building stuff, breaking it, and fixing it agai
 
 <br clear="right" />
 
+## 🐍 Me, in Python
+
+```python
+class Mehrad:
+    def __init__(self):
+        self.username = "MNSoltani"
+        self.builds   = ["websites", "web apps", "Python tools"]
+        self.stack    = ["Next.js", "React", "Tailwind", "HTML", "CSS"]
+        self.best_at  = "Python"
+        self.rule     = "if it's boring, automate it"
+
+    def say_hi(self):
+        print("Thanks for stopping by!")
+
+
+Mehrad().say_hi()
+```
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/221352995-5ac18bdf-1a19-4f99-bbb6-77559b220470.gif" width="100%" alt="automation" />
+</p>
+
 ## 🛠️ What I do
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="300" alt="building" />
 
 **🌐 Websites & web apps**<br/>
 I build sites and apps with Next.js and React — from simple landing pages to bigger projects with
@@ -40,6 +64,8 @@ Automation, scripts, small desktop and command-line tools — anything that save
 **⚡ Making things faster**<br/>
 I'm a bit obsessed with performance. If a page or a program feels slow, I want to know why.
 
+<br clear="right" />
+
 ## 🧰 Tools I use
 
 <p align="center">
@@ -53,9 +79,13 @@ I'm a bit obsessed with performance. If a page or a program feels slow, I want t
 
 ## 🌱 Right now
 
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" width="260" alt="working late" />
+
 - Building new projects with Next.js
 - Writing Python tools for my own workflow
 - Learning something new every week
+
+<br clear="right" />
 
 ## 📊 Stats
 
