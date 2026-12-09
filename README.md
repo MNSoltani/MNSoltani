@@ -95,8 +95,8 @@ I'm a bit obsessed with performance. If a page or a program feels slow, I want t
 ## 📊 Player stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=MNSoltani&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=140a26&title_color=ff3c9e&icon_color=b388ff&text_color=e0d4ff" alt="stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MNSoltani&layout=compact&theme=radical&hide_border=true&bg_color=140a26&title_color=ff3c9e&text_color=e0d4ff" alt="languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MNSoltani&theme=radical" alt="stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MNSoltani&theme=radical" alt="languages" />
 </p>
 
 <p align="center">
