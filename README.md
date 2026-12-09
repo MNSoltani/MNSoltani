@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MNSoltani&label=views&color=00b4d8&style=flat-square" alt="views" />
-  <img src="https://img.shields.io/github/followers/MNSoltani?label=followers&style=flat-square&color=0b3d91" alt="followers" />
-</p>
+  <img src="https://komarev.com/ghpvc/?username=MNSoltani&label=views&color=00b4d8&style=flat-square" alt="views" /></p>
 
 <br/>
 
